@@ -1,6 +1,6 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "followers": 13,
   "pull_requests": 31,
   "issues": 37,
@@ -160,16 +160,16 @@
     }
   ],
   "contributions": {
-    "total": 1615,
+    "total": 1617,
     "commits": 902,
     "contributed_to": 27,
-    "active_days": 202,
+    "active_days": 203,
     "first_day": "2025-11-30",
-    "last_day": "2026-12-04",
+    "last_day": "2026-12-05",
     "current_streak": {
-      "length": 6,
+      "length": 7,
       "start": "2026-11-29",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "longest_streak": {
       "length": 17,
@@ -387,7 +387,7 @@
       },
       {
         "start": "2026-11-29",
-        "count": 22
+        "count": 24
       }
     ]
   }
