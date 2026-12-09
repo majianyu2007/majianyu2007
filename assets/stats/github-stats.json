@@ -1,10 +1,10 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "followers": 13,
   "pull_requests": 31,
   "issues": 37,
-  "repositories": 30,
+  "repositories": 29,
   "stars": 17,
   "language_repositories": 27,
   "languages": [
@@ -160,16 +160,16 @@
     }
   ],
   "contributions": {
-    "total": 1674,
-    "commits": 913,
-    "contributed_to": 28,
-    "active_days": 201,
+    "total": 1682,
+    "commits": 914,
+    "contributed_to": 29,
+    "active_days": 202,
     "first_day": "2025-12-07",
-    "last_day": "2026-12-08",
+    "last_day": "2026-12-09",
     "current_streak": {
-      "length": 1,
+      "length": 2,
       "start": "2026-12-08",
-      "end": "2026-12-08"
+      "end": "2026-12-09"
     },
     "longest_streak": {
       "length": 17,
@@ -387,7 +387,7 @@
       },
       {
         "start": "2026-12-06",
-        "count": 32
+        "count": 40
       }
     ]
   }
