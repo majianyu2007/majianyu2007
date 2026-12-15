@@ -1,6 +1,6 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "followers": 13,
   "pull_requests": 31,
   "issues": 37,
@@ -11,7 +11,7 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 26.85
+      "share": 26.86
     },
     {
       "name": "JavaScript",
@@ -61,7 +61,7 @@
     {
       "name": "Swift",
       "color": "#F05138",
-      "share": 3.58
+      "share": 3.57
     },
     {
       "name": "TeX",
@@ -160,16 +160,16 @@
     }
   ],
   "contributions": {
-    "total": 1684,
-    "commits": 916,
+    "total": 1582,
+    "commits": 814,
     "contributed_to": 29,
-    "active_days": 200,
+    "active_days": 202,
     "first_day": "2025-12-14",
-    "last_day": "2026-12-13",
+    "last_day": "2026-12-15",
     "current_streak": {
-      "length": 1,
+      "length": 3,
       "start": "2026-12-13",
-      "end": "2026-12-13"
+      "end": "2026-12-15"
     },
     "longest_streak": {
       "length": 17,
@@ -387,7 +387,7 @@
       },
       {
         "start": "2026-12-13",
-        "count": 2
+        "count": 8
       }
     ]
   }
