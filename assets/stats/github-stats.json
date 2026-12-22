@@ -1,6 +1,6 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "followers": 13,
   "pull_requests": 31,
   "issues": 37,
@@ -16,7 +16,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 13.06
+      "share": 13.3
     },
     {
       "name": "HTML",
@@ -46,7 +46,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 3.95
+      "share": 3.86
     },
     {
       "name": "Java",
@@ -71,7 +71,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 1.3
+      "share": 1.26
     },
     {
       "name": "Shell",
@@ -81,7 +81,7 @@
     {
       "name": "Astro",
       "color": "#ff5a03",
-      "share": 0.27
+      "share": 0.17
     },
     {
       "name": "Cuda",
@@ -160,16 +160,16 @@
     }
   ],
   "contributions": {
-    "total": 1559,
-    "commits": 789,
+    "total": 1560,
+    "commits": 790,
     "contributed_to": 29,
-    "active_days": 201,
+    "active_days": 202,
     "first_day": "2025-12-21",
-    "last_day": "2026-12-21",
+    "last_day": "2026-12-22",
     "current_streak": {
-      "length": 1,
+      "length": 2,
       "start": "2026-12-21",
-      "end": "2026-12-21"
+      "end": "2026-12-22"
     },
     "longest_streak": {
       "length": 17,
@@ -387,7 +387,7 @@
       },
       {
         "start": "2026-12-20",
-        "count": 1
+        "count": 2
       }
     ]
   }
