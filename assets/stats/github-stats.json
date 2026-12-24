@@ -1,6 +1,6 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "followers": 13,
   "pull_requests": 31,
   "issues": 37,
@@ -71,7 +71,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 1.26
+      "share": 1.25
     },
     {
       "name": "Shell",
@@ -111,6 +111,11 @@
     {
       "name": "Objective-C",
       "color": "#438eff",
+      "share": 0.0
+    },
+    {
+      "name": "XSLT",
+      "color": "#EB8CEB",
       "share": 0.0
     },
     {
@@ -160,16 +165,16 @@
     }
   ],
   "contributions": {
-    "total": 1567,
-    "commits": 792,
+    "total": 1585,
+    "commits": 800,
     "contributed_to": 29,
-    "active_days": 205,
+    "active_days": 206,
     "first_day": "2025-12-21",
-    "last_day": "2026-12-23",
+    "last_day": "2026-12-24",
     "current_streak": {
-      "length": 3,
+      "length": 4,
       "start": "2026-12-21",
-      "end": "2026-12-23"
+      "end": "2026-12-24"
     },
     "longest_streak": {
       "length": 17,
@@ -387,7 +392,7 @@
       },
       {
         "start": "2026-12-20",
-        "count": 6
+        "count": 24
       }
     ]
   }
