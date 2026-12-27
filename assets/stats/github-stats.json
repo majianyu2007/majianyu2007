@@ -1,87 +1,87 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "followers": 13,
   "pull_requests": 31,
   "issues": 37,
-  "repositories": 29,
+  "repositories": 30,
   "stars": 18,
-  "language_repositories": 27,
+  "language_repositories": 28,
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 26.86
+      "share": 29.37
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 13.3
+      "share": 12.82
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 10.91
+      "share": 10.52
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 9.7
+      "share": 9.36
     },
     {
       "name": "C",
       "color": "#555555",
-      "share": 7.0
+      "share": 6.75
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 5.98
+      "share": 5.77
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "share": 5.79
+      "share": 5.59
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 3.86
+      "share": 3.72
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "share": 3.7
+      "share": 3.57
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 3.69
+      "share": 3.55
     },
     {
       "name": "Swift",
       "color": "#F05138",
-      "share": 3.57
+      "share": 3.45
     },
     {
       "name": "TeX",
       "color": "#3D6117",
-      "share": 3.51
+      "share": 3.38
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 1.25
+      "share": 1.21
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "share": 0.52
+      "share": 0.54
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
-      "share": 0.17
+      "share": 0.16
     },
     {
       "name": "Cuda",
@@ -89,14 +89,19 @@
       "share": 0.13
     },
     {
-      "name": "Kotlin",
-      "color": "#A97BFF",
-      "share": 0.03
+      "name": "Typst",
+      "color": "#239dad",
+      "share": 0.05
     },
     {
       "name": "PowerShell",
       "color": "#012456",
-      "share": 0.01
+      "share": 0.03
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "share": 0.03
     },
     {
       "name": "Ruby",
@@ -165,16 +170,16 @@
     }
   ],
   "contributions": {
-    "total": 1659,
-    "commits": 806,
-    "contributed_to": 29,
-    "active_days": 208,
-    "first_day": "2025-12-21",
-    "last_day": "2026-12-26",
+    "total": 1686,
+    "commits": 889,
+    "contributed_to": 30,
+    "active_days": 204,
+    "first_day": "2025-12-28",
+    "last_day": "2026-12-27",
     "current_streak": {
-      "length": 6,
+      "length": 7,
       "start": "2026-12-21",
-      "end": "2026-12-26"
+      "end": "2026-12-27"
     },
     "longest_streak": {
       "length": 17,
@@ -182,10 +187,6 @@
       "end": "2026-06-22"
     },
     "weeks": [
-      {
-        "start": "2025-12-21",
-        "count": 34
-      },
       {
         "start": "2025-12-28",
         "count": 2
@@ -392,7 +393,11 @@
       },
       {
         "start": "2026-12-20",
-        "count": 98
+        "count": 114
+      },
+      {
+        "start": "2026-12-27",
+        "count": 11
       }
     ]
   }
