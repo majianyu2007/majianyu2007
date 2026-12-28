@@ -1,11 +1,11 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "followers": 13,
   "pull_requests": 31,
   "issues": 37,
   "repositories": 30,
-  "stars": 18,
+  "stars": 20,
   "language_repositories": 28,
   "languages": [
     {
@@ -76,7 +76,7 @@
     {
       "name": "Shell",
       "color": "#89e051",
-      "share": 0.54
+      "share": 0.53
     },
     {
       "name": "Astro",
@@ -170,16 +170,16 @@
     }
   ],
   "contributions": {
-    "total": 1686,
-    "commits": 889,
-    "contributed_to": 30,
-    "active_days": 204,
+    "total": 1664,
+    "commits": 864,
+    "contributed_to": 29,
+    "active_days": 205,
     "first_day": "2025-12-28",
-    "last_day": "2026-12-27",
+    "last_day": "2026-12-28",
     "current_streak": {
-      "length": 7,
+      "length": 8,
       "start": "2026-12-21",
-      "end": "2026-12-27"
+      "end": "2026-12-28"
     },
     "longest_streak": {
       "length": 17,
@@ -393,11 +393,11 @@
       },
       {
         "start": "2026-12-20",
-        "count": 114
+        "count": 115
       },
       {
         "start": "2026-12-27",
-        "count": 11
+        "count": 22
       }
     ]
   }
