@@ -1,6 +1,6 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "followers": 13,
   "pull_requests": 31,
   "issues": 37,
@@ -11,7 +11,7 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 29.37
+      "share": 29.32
     },
     {
       "name": "JavaScript",
@@ -36,7 +36,7 @@
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 5.77
+      "share": 5.83
     },
     {
       "name": "Dart",
@@ -76,7 +76,7 @@
     {
       "name": "Shell",
       "color": "#89e051",
-      "share": 0.53
+      "share": 0.55
     },
     {
       "name": "Astro",
@@ -86,7 +86,7 @@
     {
       "name": "Cuda",
       "color": "#3A4E3A",
-      "share": 0.13
+      "share": 0.1
     },
     {
       "name": "Typst",
@@ -96,7 +96,7 @@
     {
       "name": "PowerShell",
       "color": "#012456",
-      "share": 0.03
+      "share": 0.04
     },
     {
       "name": "Kotlin",
@@ -170,16 +170,16 @@
     }
   ],
   "contributions": {
-    "total": 1664,
-    "commits": 864,
+    "total": 1671,
+    "commits": 870,
     "contributed_to": 29,
-    "active_days": 205,
+    "active_days": 206,
     "first_day": "2025-12-28",
-    "last_day": "2026-12-28",
+    "last_day": "2026-12-29",
     "current_streak": {
-      "length": 8,
+      "length": 9,
       "start": "2026-12-21",
-      "end": "2026-12-28"
+      "end": "2026-12-29"
     },
     "longest_streak": {
       "length": 17,
@@ -397,7 +397,7 @@
       },
       {
         "start": "2026-12-27",
-        "count": 22
+        "count": 29
       }
     ]
   }
