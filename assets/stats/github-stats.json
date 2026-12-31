@@ -1,11 +1,11 @@
 {
   "user": "majianyu2007",
-  "updated": "2026-12-30",
-  "followers": 13,
+  "updated": "2026-12-31",
+  "followers": 14,
   "pull_requests": 31,
   "issues": 37,
   "repositories": 30,
-  "stars": 20,
+  "stars": 21,
   "language_repositories": 28,
   "languages": [
     {
@@ -21,7 +21,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 10.52
+      "share": 10.51
     },
     {
       "name": "Rust",
@@ -36,12 +36,12 @@
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 5.83
+      "share": 5.82
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "share": 5.59
+      "share": 5.61
     },
     {
       "name": "TypeScript",
@@ -61,7 +61,7 @@
     {
       "name": "Swift",
       "color": "#F05138",
-      "share": 3.45
+      "share": 3.44
     },
     {
       "name": "TeX",
@@ -170,16 +170,16 @@
     }
   ],
   "contributions": {
-    "total": 1673,
-    "commits": 872,
+    "total": 1702,
+    "commits": 899,
     "contributed_to": 29,
-    "active_days": 207,
+    "active_days": 208,
     "first_day": "2025-12-28",
-    "last_day": "2026-12-30",
+    "last_day": "2026-12-31",
     "current_streak": {
-      "length": 10,
+      "length": 11,
       "start": "2026-12-21",
-      "end": "2026-12-30"
+      "end": "2026-12-31"
     },
     "longest_streak": {
       "length": 17,
@@ -397,7 +397,7 @@
       },
       {
         "start": "2026-12-27",
-        "count": 31
+        "count": 60
       }
     ]
   }
